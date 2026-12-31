@@ -1,1 +1,0 @@
-Image folder. logo.svg is the local Foodie logo asset. Menu and hero food photos are loaded from Unsplash image URLs in js/script.js and index.html. Replace those URLs with your own local image files if you want fully offline images.
