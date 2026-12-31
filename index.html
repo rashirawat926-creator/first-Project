@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Foodie — delicious meals delivered fresh to your doorstep." />
+  <title>Foodie — Fresh food, fast delivery</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="announcement">Freshly prepared. Delivered with love. <span>Free delivery on orders over ₹499</span></div>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Foodie home">
+      <span class="brand-mark">F</span><span>foodie<span class="brand-dot">.</span></span>
+    </a>
+    <nav class="main-nav" id="mainNav">
+      <a class="active" href="#home">Home</a>
+      <a href="#menu">Our menu</a>
+      <a href="#why-us">Why Foodie</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="cart-button" id="cartOpen" aria-label="Open shopping cart">
+        <span class="cart-icon">🛒</span><span class="cart-label">My cart</span>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span></span> GOOD FOOD, GOOD MOOD</div>
+        <h1>Your cravings.<br><em>Our kitchen.</em></h1>
+        <p>Big flavours, fresh ingredients and feel-good food — delivered straight to your door.</p>
+        <div class="hero-actions">
+          <a class="primary-button" href="#menu">Explore the menu <span>→</span></a>
+          <div class="delivery-note"><span class="delivery-icon">⚡</span><div><strong>30–40 min</strong><small>Average delivery</small></div></div>
+        </div>
+        <div class="hero-proof"><div class="avatar-stack"><span>👩🏽</span><span>👨🏻</span><span>👩🏼</span></div><div><strong>4.9/5</strong><small>Loved by 2,000+ foodies</small></div></div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-blob"></div>
+        <img class="hero-food" src="https://itsonly.recipes/images/recipeimages/classic-margherita-pizza.webp" alt="Freshly baked pizza topped with vegetables" />
+        <div class="floating-card rating-card"><span class="rating-star">★</span><div><strong>4.9 rating</strong><small>Customer favourite</small></div></div>
+        <div class="floating-card fresh-card"><span>🥬</span><div><strong>Always fresh</strong><small>Made to order</small></div></div>
+        <span class="hero-spark spark-one">✳</span><span class="hero-spark spark-two">✦</span>
+      </div>
+    </section>
+
+    <section class="category-strip" aria-label="Food categories">
+      <div class="category-intro"><span class="eyebrow">WHAT ARE YOU IN THE MOOD FOR?</span><h2>Find your flavour</h2></div>
+      <div class="category-list">
+        <button class="category-chip selected" data-category="All"><span>🍽️</span> All food</button>
+        <button class="category-chip" data-category="Pizza"><span>🍕</span> Pizza</button>
+        <button class="category-chip" data-category="Burgers"><span>🍔</span> Burgers</button>
+        <button class="category-chip" data-category="Asian"><span>🍜</span> Asian</button>
+        <button class="category-chip" data-category="Desserts"><span>🍰</span> Desserts</button>
+      </div>
+    </section>
+
+    <section class="menu-section section-wrap" id="menu">
+      <div class="section-heading">
+        <div><div class="eyebrow">MADE FRESH FOR YOU</div><h2>Popular right now <span>♥</span></h2><p>Our most-loved dishes, picked just for you.</p></div>
+        <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Search your favourite..." /></label>
+      </div>
+      <div class="food-grid" id="foodGrid"></div>
+      <p class="empty-state" id="emptyState" hidden>No dishes found. Try another search.</p>
+    </section>
+
+    <section class="promo-banner section-wrap" id="why-us">
+      <div class="promo-copy"><div class="eyebrow">A LITTLE TREAT FROM US</div><h2>Good food tastes<br />even better with <em>20% off.</em></h2><p>Use the code below on your first order. Your next favourite meal is waiting.</p><div class="coupon"><strong>FIRSTBITE20</strong><button id="copyCoupon">Copy code</button></div></div>
+      <div class="promo-art"><span class="promo-circle"></span><img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=800&q=85" alt="A table filled with delicious food" /><span class="promo-sticker">20%<small>OFF</small></span></div>
+    </section>
+
+    <section class="why-section section-wrap">
+      <div class="eyebrow">THE FOODIE PROMISE</div><h2>More than a meal. <em>A good moment.</em></h2>
+      <div class="benefit-grid">
+        <article><span class="benefit-icon">🥕</span><h3>Fresh ingredients</h3><p>Quality ingredients, thoughtfully sourced and prepared fresh.</p></article>
+        <article><span class="benefit-icon">👨‍🍳</span><h3>Made with care</h3><p>Every order is cooked when you order it — never sitting around.</p></article>
+        <article><span class="benefit-icon">🛵</span><h3>At your doorstep</h3><p>Quick, careful delivery so your food arrives ready to enjoy.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="footer-main"><a class="brand footer-brand" href="#home"><span class="brand-mark">F</span><span>foodie<span class="brand-dot">.</span></span></a><p>Good food brings people together.<br />Let’s make every bite count.</p><div class="socials"><a href="#" aria-label="Instagram">ig</a><a href="#" aria-label="Facebook">f</a><a href="#" aria-label="Twitter">𝕏</a></div></div>
+    <div class="footer-links"><strong>Explore</strong><a href="#menu">Our menu</a><a href="#why-us">Our promise</a><a href="#contact">Get in touch</a></div>
+    <div class="footer-links"><strong>Say hello</strong><a href="mailto:hello@foodie.example">hello@foodie.example</a><span>Mon – Sun, 10 AM – 11 PM</span></div>
+    <div class="footer-bottom">© 2026 Foodie. Made for food lovers. <span>Fresh food. Happy you.</span></div>
+  </footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true">
+    <div class="drawer-head"><div><span class="eyebrow">YOUR ORDER</span><h2>Your cart <span id="drawerCount">(0)</span></h2></div><button class="close-button" id="cartClose" aria-label="Close cart">×</button></div>
+    <div class="cart-items" id="cartItems"><div class="cart-empty"><span>🛍️</span><h3>Your cart is waiting</h3><p>Add something delicious from our menu.</p></div></div>
+    <div class="cart-summary"><div><span>Subtotal</span><strong id="cartSubtotal">₹0</strong></div><div><span>Delivery</span><strong id="deliveryFee">₹40</strong></div><div class="total-row"><span>Total</span><strong id="cartTotal">₹40</strong></div><button class="checkout-button" id="checkoutButton">Continue to checkout <span>→</span></button><small>Checkout is a demo — no payment will be taken.</small></div>
+  </aside>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="js/script.js"></script>
+</body>
+</html>
